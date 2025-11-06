@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness & Wellness Hub - Healthy Lifestyle for 50+</title>
+  <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <h1>💪 Fitness & Wellness Hub</h1>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="contact-us.html">Contact</a>
+        <a href="signin.html">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Your Complete Guide to Active Living After 50</h2>
+      <p>Discover comprehensive resources for low sodium diets, weight management, walking benefits, lifestyle tips, and gardening techniques.</p>
+      <button class="cta-btn" onclick="document.getElementById('topics').scrollIntoView({behavior: 'smooth'})">Explore Topics</button>
+    </div>
+  </section>
+
+  <!-- Main Topics Section -->
+  <section class="topics-section" id="topics">
+    <h2>Our Fitness & Wellness Topics</h2>
+    <p class="section-subtitle">Click on any subtopic card to learn more</p>
+    
+    <!-- Topic 1: Low Sodium Diets -->
+    <div class="main-topic">
+      <h3 class="topic-title">🧂 Low Sodium Diets</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-understanding')">
+          <h4>Understanding Sodium</h4>
+          <p>Why sodium matters for your health</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-daily-limits')">
+          <h4>Daily Sodium Limits</h4>
+          <p>Recommended intake guidelines</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-label-reading')">
+          <h4>Reading Food Labels</h4>
+          <p>Identifying sodium content</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-cooking-tips')">
+          <h4>Cooking Tips</h4>
+          <p>Preparing low sodium meals</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-seasonings')">
+          <h4>Herbs & Seasonings</h4>
+          <p>Flavorful salt alternatives</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-eating-out')">
+          <h4>Dining Out</h4>
+          <p>Restaurant meal strategies</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-recipes')">
+          <h4>Easy Recipes</h4>
+          <p>Delicious low sodium dishes</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lowsodium-health-benefits')">
+          <h4>Health Benefits</h4>
+          <p>Improved blood pressure and heart health</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 2: Weight Management -->
+    <div class="main-topic">
+      <h3 class="topic-title">⚖️ Weight Management</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-metabolism')">
+          <h4>Metabolism & Aging</h4>
+          <p>How metabolism changes after 50</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-healthy-goals')">
+          <h4>Setting Healthy Goals</h4>
+          <p>Realistic weight targets</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-nutrition')">
+          <h4>Balanced Nutrition</h4>
+          <p>Creating sustainable meal plans</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-portion-control')">
+          <h4>Portion Control</h4>
+          <p>Right serving sizes</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-physical-activity')">
+          <h4>Physical Activity</h4>
+          <p>Exercise for weight management</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-hydration')">
+          <h4>Staying Hydrated</h4>
+          <p>Water intake and weight loss</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-stress-sleep')">
+          <h4>Stress & Sleep</h4>
+          <p>Impact on weight management</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('weight-tracking')">
+          <h4>Tracking Progress</h4>
+          <p>Monitoring your journey</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 3: Walking Benefits After 50 -->
+    <div class="main-topic">
+      <h3 class="topic-title">🚶 Walking Benefits After 50</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-benefits')">
+          <h4>Health Benefits</h4>
+          <p>Cardiovascular and mental health</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-getting-started')">
+          <h4>Getting Started</h4>
+          <p>Beginning your walking routine</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-proper-form')">
+          <h4>Proper Walking Form</h4>
+          <p>Techniques to prevent injury</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-footwear')">
+          <h4>Choosing Footwear</h4>
+          <p>Best shoes for walking</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-pace-intensity')">
+          <h4>Pace & Intensity</h4>
+          <p>Finding your ideal speed</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-environment')">
+          <h4>Safe Walking Environments</h4>
+          <p>Where to walk safely</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-weather')">
+          <h4>Walking in Weather</h4>
+          <p>Tips for all seasons</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('walking-social')">
+          <h4>Walking Groups</h4>
+          <p>Community and social benefits</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 4: Lifestyle & Hobbies -->
+    <div class="main-topic">
+      <h3 class="topic-title">🎨 Lifestyle & Hobbies</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-mindfulness')">
+          <h4>Mindfulness & Meditation</h4>
+          <p>Peace and mental clarity</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-creativity')">
+          <h4>Creative Pursuits</h4>
+          <p>Art, music, and writing</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-social-connections')">
+          <h4>Social Connections</h4>
+          <p>Building relationships and community</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-learning')">
+          <h4>Lifelong Learning</h4>
+          <p>Classes and educational pursuits</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-travel')">
+          <h4>Travel Adventures</h4>
+          <p>Exploring new places safely</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-volunteering')">
+          <h4>Volunteering</h4>
+          <p>Giving back to the community</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-technology')">
+          <h4>Embracing Technology</h4>
+          <p>Staying connected digitally</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('lifestyle-purpose')">
+          <h4>Finding Purpose</h4>
+          <p>Living a meaningful life</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Topic 5: Gardening Tips -->
+    <div class="main-topic">
+      <h3 class="topic-title">🌱 Gardening Tips</h3>
+      <div class="subtopics-grid">
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-getting-started')">
+          <h4>Getting Started</h4>
+          <p>Begin your garden journey</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-plants')">
+          <h4>Easy Plants to Grow</h4>
+          <p>Beginner-friendly options</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-soil')">
+          <h4>Soil Health</h4>
+          <p>Preparing garden soil</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-watering')">
+          <h4>Watering Wisely</h4>
+          <p>Proper irrigation techniques</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-raised-beds')">
+          <h4>Raised Bed Gardening</h4>
+          <p>Accessible gardening options</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-pest-control')">
+          <h4>Natural Pest Control</h4>
+          <p>Chemical-free solutions</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-seasonal')">
+          <h4>Seasonal Gardening</h4>
+          <p>Year-round planting guide</p>
+        </div>
+        <div class="subtopic-card" onclick="openSubtopicModal('gardening-benefits')">
+          <h4>Health Benefits</h4>
+          <p>Physical and mental wellness from gardening</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBTOPIC MODALS - Low Sodium Diets -->
+  <div class="subtopic-modal" id="lowsodium-understanding-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Understanding Sodium</h2>
+      </div>
+      <div class="modal-body">
+        <p>Sodium is an essential mineral that helps regulate blood pressure, fluid balance, and nerve function. However, excessive sodium intake is linked to high blood pressure, heart disease, and stroke. Most Americans consume far more sodium than recommended. Understanding how much sodium you need and where it comes from is the first step toward a healthier diet. The American Heart Association recommends no more than 2,300mg per day, though ideally less than 1,500mg for better heart health.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-daily-limits-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Daily Sodium Limits</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>General Recommendation:</strong> Less than 2,300mg per day (about 1 teaspoon of salt)</p>
+        <p><strong>Ideal Goal:</strong> 1,500mg per day for optimal heart health</p>
+        <p><strong>High-Risk Groups:</strong> People with hypertension, heart disease, or diabetes should aim for 1,500mg daily</p>
+        <p>To put this in perspective, just one fast food meal can contain 1,000-2,000mg of sodium. Reading labels and tracking intake helps you stay within recommended limits. Working with a healthcare provider or dietitian helps establish personalized sodium goals.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-label-reading-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Reading Food Labels for Sodium Content</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Understanding Label Terms:</strong></p>
+        <p>• Sodium-Free: Less than 5mg per serving</p>
+        <p>• Very Low Sodium: 35mg or less per serving</p>
+        <p>• Low Sodium: 140mg or less per serving</p>
+        <p>• Reduced Sodium: At least 25% less than standard version</p>
+        <p>• Light in Sodium: 50% less than standard version</p>
+        <p>Always check serving sizes and multiply sodium content by the number of servings you consume. Condiments, canned foods, and processed items are typically high in sodium even if they don't taste salty. Comparing brands helps you find lower-sodium options.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-cooking-tips-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Cooking Tips for Low Sodium Meals</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Cooking Strategies:</strong></p>
+        <p>• Rinse canned beans and vegetables to reduce sodium by up to 40%</p>
+        <p>• Use fresh ingredients instead of processed foods</p>
+        <p>• Cook at home where you control sodium levels</p>
+        <p>• Avoid adding salt during cooking; season afterward if needed</p>
+        <p>• Use cooking methods like grilling, steaming, and baking</p>
+        <p>• Limit condiments, sauces, and dressings which are high in sodium</p>
+        <p>• Make your own broths and stocks instead of using canned versions</p>
+        <p>Homemade meals give you complete control over sodium content while maintaining flavor through other seasonings.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-seasonings-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Herbs & Seasonings for Flavor</h2>
+      </div>
+      <div class="modal-body">
+        <p>You don't need salt to make food delicious. Explore these flavorful alternatives:</p>
+        <p><strong>Herbs:</strong> Basil, oregano, thyme, rosemary, cilantro, parsley</p>
+        <p><strong>Spices:</strong> Black pepper, garlic, ginger, cumin, paprika, cinnamon</p>
+        <p><strong>Acids:</strong> Lemon juice, lime juice, vinegar add brightness without sodium</p>
+        <p><strong>Aromatics:</strong> Onions, garlic, shallots provide depth</p>
+        <p><strong>Salt-Free Seasonings:</strong> Mrs. Dash, Spike, Garlic powder, onion powder</p>
+        <p>Experiment with different combinations to find flavor profiles you enjoy. Fresh herbs are more flavorful than dried, though dried herbs work well too. Building a diverse spice rack opens endless possibilities for low-sodium cooking.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-eating-out-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Dining Out Strategies</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Restaurant Eating Tips:</strong></p>
+        <p>• Ask for food to be prepared without added salt or sauces on the side</p>
+        <p>• Choose grilled, steamed, or baked options instead of fried</p>
+        <p>• Request sauces and dressings separately</p>
+        <p>• Opt for fresh fruits and vegetables as sides</p>
+        <p>• Limit bread and chips served before meals</p>
+        <p>• Choose water or unsweetened beverages</p>
+        <p>• Look for restaurants with nutritional information available</p>
+        <p>Many restaurants are happy to accommodate special requests. Don't hesitate to ask how dishes are prepared and request modifications. Choose restaurants that offer grilled proteins and vegetable options.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-recipes-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Easy Low Sodium Recipes</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Sample Recipe Ideas:</strong></p>
+        <p><strong>Mediterranean Grilled Chicken:</strong> Season chicken with lemon, garlic, olive oil, and oregano</p>
+        <p><strong>Vegetable Stir-Fry:</strong> Mix fresh vegetables with garlic and ginger, use low-sodium soy sauce</p>
+        <p><strong>Homemade Minestrone:</strong> Make from scratch with fresh vegetables and herbs</p>
+        <p><strong>Baked Salmon:</strong> Season with dill, lemon, and black pepper</p>
+        <p><strong>Quinoa Buddha Bowl:</strong> Combine quinoa, roasted vegetables, and herbs</p>
+        <p><strong>Zucchini Noodles with Pesto:</strong> Fresh basil pesto made with garlic and nuts</p>
+        <p>These recipes are simple, nutritious, and full of flavor without excess sodium. Keep recipes simple and let fresh ingredients shine.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lowsodium-health-benefits-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Health Benefits of Low Sodium Diet</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Proven Benefits Include:</strong></p>
+        <p>• Lower blood pressure (can reduce hypertension)</p>
+        <p>• Reduced risk of heart disease and stroke</p>
+        <p>• Decreased fluid retention and bloating</p>
+        <p>• Better kidney function</p>
+        <p>• Reduced risk of osteoporosis</p>
+        <p>• Improved overall cardiovascular health</p>
+        <p>Studies show that reducing sodium intake by just 1,000mg daily can significantly lower blood pressure. The longer you maintain a low-sodium diet, the greater the benefits. Combined with other healthy habits, low sodium eating is one of the most impactful dietary changes you can make.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Weight Management -->
+  <div class="subtopic-modal" id="weight-metabolism-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Metabolism & Aging</h2>
+      </div>
+      <div class="modal-body">
+        <p>Metabolism naturally slows with age due to loss of muscle mass, hormonal changes, and decreased physical activity. On average, people lose 3-5% of muscle mass per decade after age 30, accelerating after age 50. This reduction directly impacts calorie burning capacity. However, this isn't inevitable - regular exercise, especially strength training, can preserve muscle mass and maintain metabolic rate. Additionally, certain foods and habits can boost metabolism, helping offset age-related changes.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-healthy-goals-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Setting Healthy Weight Goals</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Goal-Setting Guidelines:</strong></p>
+        <p>• Calculate your BMI (Body Mass Index) as a starting point</p>
+        <p>• Aim for 1-2 pounds of weight loss per week (sustainable rate)</p>
+        <p>• Focus on how you feel, not just the scale</p>
+        <p>• Set both weight and fitness-based goals</p>
+        <p>• Make goals SMART: Specific, Measurable, Achievable, Relevant, Time-bound</p>
+        <p>• Consider working with a healthcare provider or dietitian</p>
+        <p>Realistic goals lead to sustainable success. Rather than dramatic weight loss, focus on building healthy habits. Losing even 5-10% of body weight provides significant health benefits.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-nutrition-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Balanced Nutrition for Weight Loss</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Nutrition Principles:</strong></p>
+        <p>• Include lean proteins at each meal (helps with satiety and muscle preservation)</p>
+        <p>• Choose whole grains over refined carbohydrates</p>
+        <p>• Fill half your plate with vegetables</p>
+        <p>• Include healthy fats from nuts, seeds, and oils</p>
+        <p>• Limit added sugars and processed foods</p>
+        <p>• Stay hydrated with water throughout the day</p>
+        <p>A balanced approach that includes all food groups is more sustainable than restrictive diets. Focus on adding nutritious foods rather than just restricting calories. This approach naturally reduces overall intake while improving nutrient absorption.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-portion-control-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Portion Control Strategies</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Practical Portion Tips:</strong></p>
+        <p>• Use smaller plates and bowls (helps with visual perception)</p>
+        <p>• Pre-portion snacks into containers</p>
+        <p>• Read nutrition labels for serving sizes</p>
+        <p>• Use your hand as a guide: palm = protein, fist = vegetables, cupped hand = carbs</p>
+        <p>• Eat slowly and chew thoroughly</p>
+        <p>• Stop eating when 80% full, not completely stuffed</p>
+        <p>• Measure foods initially to learn proper portions</p>
+        <p>Portion control doesn't mean deprivation - it means enjoying foods in amounts that support your goals. Over time, these habits become automatic.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-physical-activity-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Physical Activity for Weight Management</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Exercise Recommendations:</strong></p>
+        <p>• Aim for 150 minutes of moderate aerobic activity weekly</p>
+        <p>• Include strength training 2-3 times per week to preserve muscle mass</p>
+        <p>• Add daily movement like walking, gardening, or housework</p>
+        <p>• Mix cardio, strength, and flexibility exercises</p>
+        <p>• Start gradually and increase intensity over time</p>
+        <p>Regular physical activity burns calories, preserves muscle, improves cardiovascular health, and enhances mood. The combination of consistent exercise and healthy eating produces the best sustainable results.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-hydration-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Hydration and Weight Loss</h2>
+      </div>
+      <div class="modal-body">
+        <p>Proper hydration is essential for weight management. Water boosts metabolism, aids digestion, helps maintain muscle during weight loss, and can suppress appetite. Often what feels like hunger is actually thirst. Drinking water before meals can reduce calorie intake. Additionally, choosing water over sugary beverages eliminates hundreds of empty calories. Aim for at least 8-10 glasses daily, more if you exercise. Your body's hydration needs increase with physical activity.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-stress-sleep-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Stress, Sleep & Weight Management</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>The Connection:</strong></p>
+        <p>• Poor sleep increases hunger hormones and cravings</p>
+        <p>• Chronic stress elevates cortisol, promoting fat storage</p>
+        <p>• Lack of sleep reduces willpower and healthy choices</p>
+        <p>• Quality sleep supports metabolism and recovery</p>
+        <p><strong>Solutions:</strong></p>
+        <p>• Aim for 7-9 hours of quality sleep nightly</p>
+        <p>• Practice stress-management like meditation or yoga</p>
+        <p>• Create a consistent sleep schedule</p>
+        <p>Addressing sleep and stress is as important as diet and exercise for successful weight management.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="weight-tracking-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Tracking Your Progress</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Tracking Methods:</strong></p>
+        <p>• Weigh yourself weekly (not daily - weight fluctuates)</p>
+        <p>• Take body measurements (inches lost may not show on scale)</p>
+        <p>• Track energy levels and how clothes fit</p>
+        <p>• Keep a food journal to identify patterns</p>
+        <p>• Use fitness apps to monitor activity</p>
+        <p>• Take progress photos for visual comparison</p>
+        <p>Focus on non-scale victories: improved energy, better sleep, clothes fitting better. These often precede weight loss and are equally important indicators of progress. Regular tracking keeps you motivated and accountable.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Walking Benefits -->
+  <div class="subtopic-modal" id="walking-benefits-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Health Benefits of Walking</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Physical Health Benefits:</strong></p>
+        <p>• Improves cardiovascular health and reduces heart disease risk</p>
+        <p>• Strengthens bones and muscles</p>
+        <p>• Helps maintain healthy weight</p>
+        <p>• Reduces risk of type 2 diabetes</p>
+        <p>• Lowers blood pressure and cholesterol</p>
+        <p><strong>Mental Health Benefits:</strong></p>
+        <p>• Reduces anxiety and depression</p>
+        <p>• Improves mood and mental clarity</p>
+        <p>• Enhances cognitive function and memory</p>
+        <p>• Provides stress relief and relaxation</p>
+        <p>Walking is one of the most effective and accessible forms of exercise, with benefits comparable to more intense activities.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-getting-started-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Getting Started with a Walking Routine</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Beginner's Guide:</strong></p>
+        <p>• Start with 10-15 minutes daily if you're sedentary</p>
+        <p>• Gradually increase duration each week</p>
+        <p>• Aim for consistency over intensity initially</p>
+        <p>• Choose a time that fits your schedule</p>
+        <p>• Pick a route you enjoy</p>
+        <p>• Set realistic goals (like 30 minutes most days)</p>
+        <p>• Consider walking with a friend for accountability</p>
+        <p>• Consult your doctor before starting if you have health concerns</p>
+        <p>The best walking routine is one you'll stick with. Start slowly and build gradually to prevent injury and burnout.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-proper-form-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Proper Walking Form</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Correct Walking Posture:</strong></p>
+        <p>• Keep head up and eyes forward</p>
+        <p>• Relax shoulders; don't hunch</p>
+        <p>• Engage your core muscles</p>
+        <p>• Swing arms naturally at your sides</p>
+        <p>• Land heel first, rolling to toe</p>
+        <p>• Keep stride comfortable, not exaggerated</p>
+        <p>• Maintain an upright posture</p>
+        <p><strong>Common Mistakes to Avoid:</strong></p>
+        <p>• Looking down at the ground</p>
+        <p>• Taking overly long strides</p>
+        <p>• Tensing your shoulders</p>
+        <p>• Walking too fast when starting out</p>
+        <p>Proper form prevents injury, improves efficiency, and reduces strain on joints.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-footwear-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Choosing the Right Footwear</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Shoe Characteristics to Look For:</strong></p>
+        <p>• Designed specifically for walking (not running)</p>
+        <p>• Good arch support for your foot type</p>
+        <p>• Cushioning for comfort and shock absorption</p>
+        <p>• Proper fit with minimal heel slip</p>
+        <p>• Breathable upper material</p>
+        <p>• Flexible sole for natural foot motion</p>
+        <p><strong>Shopping Tips:</strong></p>
+        <p>• Shop in the afternoon when feet are slightly swollen</p>
+        <p>• Have your gait analyzed at specialty shoe stores</p>
+        <p>• Replace shoes every 300-500 miles</p>
+        <p>• Consider custom orthotics if you have specific needs</p>
+        <p>Proper footwear prevents blisters, injuries, and foot pain during walking.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-pace-intensity-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Walking Pace & Intensity</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Pace Guidelines:</strong></p>
+        <p>• Casual/Leisurely: 2-3 mph (easy conversation)</p>
+        <p>• Moderate: 3-4 mph (can talk but slightly breathless)</p>
+        <p>• Brisk: 4-5 mph (harder to hold conversation)</p>
+        <p>• Power Walking: 5+ mph (significant exertion)</p>
+        <p><strong>Intensity Recommendations:</strong></p>
+        <p>• Beginners: Start with leisurely pace</p>
+        <p>• Aim for moderate intensity for health benefits</p>
+        <p>• Vary pace to prevent boredom and plateau</p>
+        <p>• Use the "talk test": should be able to talk but not sing</p>
+        <p>Find a pace that feels challenging but sustainable. You can always increase speed or distance gradually.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-environment-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Safe Walking Environments</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Safe Walking Locations:</strong></p>
+        <p>• Dedicated walking/hiking trails</p>
+        <p>• Parks with well-maintained paths</p>
+        <p>• Neighborhoods with sidewalks and good lighting</p>
+        <p>• Treadmills in gyms for all-weather walking</p>
+        <p>• Shopping malls (climate controlled)</p>
+        <p><strong>Safety Precautions:</strong></p>
+        <p>• Walk during daylight hours</p>
+        <p>• Choose well-lit, populated areas</p>
+        <p>• Vary your route to stay engaged</p>
+        <p>• Watch for hazards like uneven pavement</p>
+        <p>• Carry identification and water</p>
+        <p>• Walk with a partner when possible</p>
+        <p>• Inform someone of your walking plans</p>
+        <p>Safe environments encourage regular walking and reduce injury risk.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-weather-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Walking in Different Weather</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Hot Weather Walking:</strong></p>
+        <p>• Walk early morning or late evening</p>
+        <p>• Wear lightweight, light-colored clothing</p>
+        <p>• Apply sunscreen</p>
+        <p>• Drink water frequently</p>
+        <p><strong>Cold Weather Walking:</strong></p>
+        <p>• Layer clothing for easy adjustment</p>
+        <p>• Wear a hat and gloves</p>
+        <p>• Choose icy-weather shoes with good traction</p>
+        <p>• Walk during daylight hours</p>
+        <p><strong>Rainy Weather:</strong></p>
+        <p>• Wear water-resistant jacket</p>
+        <p>• Choose shoes with good grip</p>
+        <p>• Consider treadmill walking</p>
+        <p>Walking year-round provides consistent benefits and prevents seasonal inactivity.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="walking-social-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Walking Groups & Social Benefits</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Benefits of Walking with Others:</strong></p>
+        <p>• Increased accountability and consistency</p>
+        <p>• Social connection and friendship building</p>
+        <p>• Motivation through group energy</p>
+        <p>• Fun and enjoyable experience</p>
+        <p>• Mental health benefits from social interaction</p>
+        <p><strong>Finding Walking Groups:</strong></p>
+        <p>• Local parks departments often sponsor walks</p>
+        <p>• Walking clubs in your community</p>
+        <p>• Senior centers and community centers</p>
+        <p>• Friends, family, or neighbors</p>
+        <p>• Online groups organizing local walking meetups</p>
+        <p>Walking with a group makes exercise more enjoyable and sustainable long-term.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Lifestyle & Hobbies -->
+  <div class="subtopic-modal" id="lifestyle-mindfulness-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Mindfulness & Meditation</h2>
+      </div>
+      <div class="modal-body">
+        <p>Mindfulness and meditation are powerful practices for reducing stress, improving mental clarity, and enhancing overall wellbeing. Meditation involves focusing your mind, typically on breath, a mantra, or body sensations. Regular practice can lower anxiety, reduce blood pressure, improve sleep, and enhance emotional resilience. You don't need special equipment or a long time - even 5-10 minutes daily provides benefits. Many apps and online resources offer guided meditations for beginners. Starting with simple breathing exercises is an excellent introduction.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-creativity-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Creative Pursuits</h2>
+      </div>
+      <div class="modal-body">
+        <p>Creative activities are deeply fulfilling and beneficial for cognitive health and wellbeing. Whether it's painting, drawing, playing music, writing, dancing, or crafting, these pursuits engage your mind, boost mood, and provide a sense of accomplishment. Creative activities reduce stress, enhance memory, and may lower risk of dementia. You don't need to be talented or experienced - the joy comes from the process, not the product. Many communities offer classes for older adults. Joining a creative group adds social connection to the creative experience.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-social-connections-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Building Social Connections</h2>
+      </div>
+      <div class="modal-body">
+        <p>Social connections are vital for longevity and quality of life. Strong relationships reduce stress, improve mental health, and even increase physical health. After 50, it's important to nurture existing relationships and build new ones. Ways to strengthen connections include joining clubs or groups around shared interests, volunteering, taking classes, maintaining regular contact with family and friends, and using technology to stay connected. Don't wait for others to reach out - take initiative in building community. Even one close relationship provides significant health benefits.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-learning-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Lifelong Learning</h2>
+      </div>
+      <div class="modal-body">
+        <p>Learning keeps your mind active and engaged. The saying "use it or lose it" applies to mental function - continued learning supports cognitive health and may reduce dementia risk. Opportunities include: university courses for seniors, local community classes, online courses, books and podcasts, travel and cultural experiences, learning languages, and mastering new skills. Choose topics that genuinely interest you. Learning should be enjoyable, not a chore. Many institutions offer discounted rates for older adults. The process of learning is more important than mastery.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-travel-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Travel Adventures</h2>
+      </div>
+      <div class="modal-body">
+        <p>Travel enriches life by exposing you to new experiences, cultures, and perspectives. Traveling after 50 is increasingly common and rewarding. Tips for safe travel include: plan trips that match your fitness level, book travel insurance, arrange mobility accommodations in advance, travel with a companion if possible, maintain medication schedules, stay hydrated, and choose destinations with good healthcare facilities. Slow travel (spending more time in fewer places) reduces stress. Group tours can simplify planning. Many destinations offer senior discounts. Travel creates memories, builds confidence, and expands your world.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-volunteering-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Volunteering</h2>
+      </div>
+      <div class="modal-body">
+        <p>Volunteering provides purpose, social connection, and physical activity while helping others. Benefits include improved mental health, increased happiness, sense of purpose, and meaningful relationships. Opportunities are abundant: nonprofits, schools, hospitals, animal shelters, community centers, tutoring, mentoring, and disaster relief. Choose activities matching your interests and abilities. You can volunteer part-time or full-time, regularly or occasionally. Volunteering provides a sense of contribution and impact that enriches quality of life. Many volunteers report that giving to others provides as much benefit as receiving.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-technology-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Embracing Technology</h2>
+      </div>
+      <div class="modal-body">
+        <p>Technology offers tremendous benefits for connection, entertainment, and health management. Video calls allow you to connect with distant family and friends. Social media helps maintain relationships and join interest-based groups. Health apps track fitness, medications, and medical appointments. Streaming services provide entertainment. Online shopping simplifies errands. Digital navigation helps with directions. Email keeps you connected. Don't be intimidated - start with basics. Many libraries, senior centers, and community colleges offer free technology classes. Family members can help you learn. Technology can significantly enhance quality of life and independence.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="lifestyle-purpose-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Finding Purpose in Later Life</h2>
+      </div>
+      <div class="modal-body">
+        <p>Finding purpose is essential for wellbeing and longevity. Purpose can come from relationships (family, friends), activities (hobbies, volunteering), spiritual practices, learning, mentoring younger generations, or contributing to your community. Reflect on what gives you joy and meaning. Purpose isn't a single thing - it can evolve throughout your life. People with strong sense of purpose tend to live longer, have better health, and experience greater life satisfaction. Don't wait to find purpose - actively create it through the activities you choose and the connections you build. Your experience and wisdom are valuable contributions.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTOPIC MODALS - Gardening Tips -->
+  <div class="subtopic-modal" id="gardening-getting-started-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Getting Started with Gardening</h2>
+      </div>
+      <div class="modal-body">
+        <p>Starting a garden is easier than you think, even for beginners. First, assess your available space - you can garden in a yard, on a balcony, or on a windowsill. Determine your sunlight exposure (most vegetables need 6-8 hours). Start small with just a few plants to build confidence. Choose easy plants like tomatoes, herbs, lettuce, or marigolds. Gather basic tools: spade, trowel, watering can, and gloves. Visit a local nursery for plant selection advice. Start with seeds or seedlings. Join a gardening club or online community for support and tips. Remember that gardening is forgiving - mistakes are learning opportunities.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-plants-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Easy Plants to Grow</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Beginner-Friendly Plants:</strong></p>
+        <p><strong>Vegetables:</strong> Tomatoes, zucchini, lettuce, spinach, carrots, green beans, peppers</p>
+        <p><strong>Herbs:</strong> Basil, rosemary, thyme, oregano, mint, parsley</p>
+        <p><strong>Flowers:</strong> Sunflowers, marigolds, zinnias, daisies, lavender</p>
+        <p><strong>Container Plants:</strong> Potatoes, strawberries, peas, radishes</p>
+        <p>These plants are forgiving of beginner mistakes, grow relatively quickly, and provide visible rewards. Many are perennials that return year after year. Start with what you enjoy eating or what attracts you visually. Success with a few plants builds confidence for expanding your garden.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-soil-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Soil Health & Preparation</h2>
+      </div>
+      <div class="modal-body">
+        <p>Healthy soil is the foundation of successful gardening. Good soil contains organic matter, proper pH, and beneficial microorganisms. Before planting, test your soil pH and nutrient levels (kits available at garden centers). Amend soil with compost - this improves structure, drainage, and nutrient content. Add 2-3 inches of compost yearly. Mulch around plants to retain moisture and regulate temperature. Avoid compacting soil by not walking on plant beds. Earthworms indicate healthy soil. If your soil is poor, use raised beds or containers with quality potting soil. Healthy soil means healthier plants and fewer pest problems.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-watering-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Watering Wisely</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Watering Guidelines:</strong></p>
+        <p>• Most plants need 1 inch of water weekly (from rain or watering)</p>
+        <p>• Water early morning or late evening to minimize evaporation</p>
+        <p>• Water soil, not foliage, to prevent disease</p>
+        <p>• Check soil moisture 2 inches deep before watering</p>
+        <p>• Water deeply but less frequently rather than frequent shallow watering</p>
+        <p>• Use drip irrigation or soaker hoses for efficiency</p>
+        <p>• Water more frequently in hot, dry conditions</p>
+        <p><strong>Signs of Overwatering:</strong> Yellow leaves, wilting despite moist soil, mold/fungus</p>
+        <p><strong>Signs of Underwatering:</strong> Dry, crispy leaves, stunted growth, wilt that improves with water</p>
+        <p>Proper watering is crucial for plant health and prevents the most common gardening problem - overwatering.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-raised-beds-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Raised Bed Gardening</h2>
+      </div>
+      <div class="modal-body">
+        <p>Raised beds are excellent for accessible gardening, especially as we age. They reduce bending and straining on joints. Beds can be built at whatever height is comfortable (typically 24-36 inches). Other benefits include better soil quality control, improved drainage, warmer soil in spring, and reduced weeds. You can build raised beds from untreated wood, composite materials, or purchase ready-made kits. Fill with quality soil and compost mixture. Raised beds take up minimal space and can be placed on patios or balconies. They're perfect for people with mobility limitations or back problems. Start with one or two beds to test the system.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-pest-control-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Natural Pest Control</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Natural Solutions:</strong></p>
+        <p>• Companion planting: Plant marigolds with vegetables to deter pests</p>
+        <p>• Hand removal: Pick off large insects and caterpillars</p>
+        <p>• Neem oil spray: Natural pesticide for various pests</p>
+        <p>• Insecticidal soap: Effective on soft-bodied insects</p>
+        <p>• Encourage beneficial insects: Ladybugs and lacewings eat pests</p>
+        <p>• Water spray: Strong spray of water removes many pests</p>
+        <p>• Mulch: Prevents some soil-borne pests</p>
+        <p>• Attract birds: They eat insects naturally</p>
+        <p>Avoid chemical pesticides which harm beneficial insects, contaminate soil, and affect health. Natural methods work well when used consistently.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-seasonal-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Seasonal Gardening Guide</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Spring:</strong> Plant warm-season vegetables and flowers, prepare beds, start seeds indoors</p>
+        <p><strong>Summer:</strong> Maintain watering, deadhead flowers, harvest vegetables, mulch to retain moisture</p>
+        <p><strong>Fall:</strong> Plant cool-season vegetables, plant spring-blooming bulbs, harvest remaining crops</p>
+        <p><strong>Winter:</strong> Plan next year's garden, maintain tools, add compost, enjoy your accomplishments</p>
+        <p>Your growing zone determines specific timing - check USDA hardiness zone for your area. Local gardening groups and extension services provide zone-specific advice. Succession planting (planting crops at intervals) provides continuous harvests. Seasonal variations keep gardening interesting year-round.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic-modal" id="gardening-benefits-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Health Benefits of Gardening</h2>
+      </div>
+      <div class="modal-body">
+        <p><strong>Physical Benefits:</strong></p>
+        <p>• Moderate physical activity (burns 300+ calories hourly)</p>
+        <p>• Improves strength, flexibility, and balance</p>
+        <p>• Lowers blood pressure and improves heart health</p>
+        <p>• Reduces arthritis pain through gentle movement</p>
+        <p><strong>Mental & Emotional Benefits:</strong></p>
+        <p>• Reduces stress and anxiety</p>
+        <p>• Improves mood and sense of accomplishment</p>
+        <p>• Provides purpose and meaning</p>
+        <p>• Encourages social connection with other gardeners</p>
+        <p>• Provides time in nature and sunlight (Vitamin D)</p>
+        <p>Gardening combines physical activity, stress relief, social engagement, and access to fresh produce - a complete wellness activity.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sign Up Popup (appears after 5 seconds) -->
+  <div class="signup-popup" id="signupPopup">
+    <div class="popup-overlay"></div>
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <h3>Join Our Community</h3>
+      <p>Get personalized wellness tips and lifestyle updates delivered to your inbox</p>
+      <form class="signup-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Sign Up Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="contact-us.html">Contact</a>
+        <a href="signin.html">Sign In</a>
+      </div>
+      <div class="footer-section">
+        <h4>Policies</h4>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-conditions.html">Terms & Conditions</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>Email: info@fitnesswellness.com</p>
+        <p>Phone: 1-800-FITNESS</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Fitness & Wellness Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
